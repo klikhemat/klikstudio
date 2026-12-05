@@ -1,0 +1,9 @@
+{
+  "versi": "2.0.0",
+  "paket": "klikstudio-2.0.0.tar.gz",
+  "tanggal": "2026-12-05",
+  "wajib": false,
+  "catatan": [
+    "Rilis pertama KlikStudio"
+  ]
+}

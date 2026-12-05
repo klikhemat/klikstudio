@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pasang KlikStudio</title>
+<meta name="description" content="Panduan memasang KlikStudio 2.0.0 di komputer Anda — Windows, macOS, Linux, atau server.">
+<meta name="theme-color" content="#0B0B0E">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--paper:#0B0B0E;--sheet:#15151B;--sheet-2:#1B1B23;--well:#111116;--rule:#2A2A33;--rule-2:#3A3A47;--ink:#F2F1EC;--ink-2:#D9D8DF;--pencil:#B0AFBA;--faint:#8E8D99;--acc:#C8F031;--acc-ink:#11140A;--acc-soft:rgba(200,240,49,.1);--acc-line:rgba(200,240,49,.38);--ok:#5BE38C;--ok-soft:rgba(91,227,140,.1);--warn:#FFC145;--warn-soft:rgba(255,193,69,.1);
+  --font:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--fd:"Space Grotesk","Inter",sans-serif;--mono:"JetBrains Mono",ui-monospace,Consolas,monospace;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:radial-gradient(1100px 520px at 90% -10%,rgba(200,240,49,.09),transparent 60%),var(--paper);color:var(--ink);font:500 16px/1.6 var(--font);-webkit-font-smoothing:antialiased}
+a{color:var(--acc)}
+.wrap{max-width:880px;margin:0 auto;padding:28px 20px 80px}
+.brand{display:flex;align-items:center;gap:10px;font:700 17px var(--fd)}
+.mk{width:36px;height:36px;border-radius:10px;background:var(--acc);color:var(--acc-ink);display:grid;place-items:center}
+.mk svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.eyebrow{font:600 12.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-top:40px}
+h1{font:700 clamp(32px,6vw,52px)/1.03 var(--fd);letter-spacing:-.03em;margin:10px 0 12px;text-wrap:balance}
+.lead{color:var(--pencil);font-size:17px;max-width:62ch;margin:0}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.fact{display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border-radius:99px;background:var(--sheet);border:1px solid var(--rule);font-size:14px;color:var(--ink-2)}
+.fact svg{width:16px;height:16px;stroke:var(--acc);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+h2{font:700 22px/1.25 var(--fd);letter-spacing:-.02em;margin:44px 0 14px}
+.os{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.os button{min-height:56px;border-radius:12px;border:1px solid var(--rule-2);background:var(--sheet);color:var(--ink);font:650 15px var(--font);cursor:pointer;display:flex;align-items:center;justify-content:center;gap:9px;transition:border-color .15s,background-color .15s}
+.os button svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.os button:hover{border-color:var(--faint)}
+.os button[aria-pressed="true"]{border-color:var(--acc);background:var(--acc-soft);box-shadow:inset 0 0 0 1px var(--acc)}
+.os small{display:block;font:500 12px var(--font);color:var(--pencil)}
+.detected{margin-top:10px;font-size:14px;color:var(--pencil)}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.st{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:20px;border-radius:16px;background:var(--sheet);border:1px solid var(--rule)}
+.st .n{width:44px;height:44px;border-radius:12px;border:1px solid var(--acc-line);color:var(--acc);display:grid;place-items:center;font:700 16px var(--mono)}
+.st b{display:block;font:700 18px/1.3 var(--fd);letter-spacing:-.01em}
+.st p{margin:6px 0 0;color:var(--pencil)}
+.st p b{display:inline;font:inherit;color:var(--ink-2);font-weight:700}
+kbd{font:600 13px var(--mono);padding:2px 7px;border-radius:6px;background:var(--sheet-2);border:1px solid var(--rule-2);color:var(--ink);white-space:nowrap}
+.cmd{display:flex;gap:10px;align-items:stretch;margin-top:12px;flex-wrap:wrap}
+.cmd code{flex:1 1 380px;min-width:0;display:block;padding:14px 16px;border-radius:12px;background:#050507;border:1px dashed var(--acc-line);font:600 14px/1.5 var(--mono);color:var(--acc);word-break:break-all;user-select:all}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:12px 20px;border-radius:12px;border:1px solid var(--acc);background:var(--acc);color:var(--acc-ink);font:700 15px var(--font);cursor:pointer;text-decoration:none;transition:transform .1s var(--ease),background-color .15s}
+.btn:hover{background:#D6F75A}.btn:active{transform:translateY(1px)}
+.btn.sec{background:var(--sheet-2);color:var(--ink);border-color:var(--rule-2)}.btn.sec:hover{border-color:var(--faint)}
+.btn svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+:is(button,a,code,summary):focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.live{margin-top:14px;padding:22px;border-radius:18px;border:1px solid var(--rule-2);background:var(--sheet);display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.live .dot{width:14px;height:14px;border-radius:50%;background:var(--warn);box-shadow:0 0 0 6px var(--warn-soft);flex:none;animation:pulse 1.4s ease-in-out infinite}
+.live.on{border-color:var(--ok);background:linear-gradient(180deg,var(--ok-soft),var(--sheet))}
+.live.on .dot{background:var(--ok);box-shadow:0 0 0 6px var(--ok-soft);animation:none}
+.live .tx{flex:1 1 260px}.live .tx b{display:block;font:700 18px var(--fd)}.live .tx span{color:var(--pencil);font-size:15px}
+@keyframes pulse{50%{opacity:.4}}
+.next{display:none;margin-top:12px;padding:20px;border-radius:16px;border:1px solid var(--acc-line);background:var(--acc-soft)}
+.next.on{display:block}
+.next ol{margin:8px 0 0;padding-left:20px;color:var(--ink-2)}.next li{margin:6px 0}
+details{margin-top:10px;padding:16px 18px;border-radius:14px;background:var(--sheet);border:1px solid var(--rule)}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:10px;min-height:28px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:700 20px var(--mono);color:var(--acc)}
+details[open] summary::after{content:"–"}
+details p,details li{color:var(--pencil);font-size:15px}
+details code{font:600 13px var(--mono);color:var(--ink);background:var(--well);padding:2px 6px;border-radius:6px;word-break:break-all}
+.foot{margin-top:48px;color:var(--faint);font-size:13.5px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ok);color:#06210F;padding:12px 18px;border-radius:12px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.on{opacity:1}
+@media (max-width:640px){.os{grid-template-columns:1fr 1fr}.st{grid-template-columns:1fr;gap:10px;padding:16px}.cmd .btn{width:100%}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="brand"><span class="mk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5 17.5 9l-4.6 1.4L11 15z"/><path d="m12.9 10.4 4.3 4.3"/><path d="M5 19.5h14"/></svg></span>KlikStudio</div>
+  <div class="eyebrow">Panduan pemasangan · versi 2.0.0</div>
+  <h1>Pasang KlikStudio di komputer Anda</h1>
+  <p class="lead">Cukup salin satu perintah, tempel, lalu tekan Enter. Halaman ini memberi tahu begitu KlikStudio sudah menyala — tidak perlu mengerti pemrograman.</p>
+  <div class="facts">
+    <span class="fact"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Sekitar 2 menit</span>
+    <span class="fact"><svg viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/></svg>Tanpa hak administrator</span>
+    <span class="fact"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2.5 19h19"/></svg>Berjalan di komputer Anda sendiri</span>
+  </div>
+
+  <h2>1. Pilih komputer Anda</h2>
+  <div class="os" role="group" aria-label="Sistem operasi">
+    <button type="button" data-os="win" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3.5 5.5 10.5 4.5v7h-7zM12.5 4.2l8-1.2v8.5h-8zM3.5 12.5h7v7l-7-1zM12.5 12.5h8V21l-8-1.2z"/></svg><span>Windows<small>10 / 11</small></span></button>
+    <button type="button" data-os="mac" aria-pressed="false"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2.5 19h19"/></svg><span>Mac<small>macOS 12+</small></span></button>
+    <button type="button" data-os="linux" aria-pressed="false"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3M12 15h5"/></svg><span>Linux<small>desktop</small></span></button>
+    <button type="button" data-os="vps" aria-pressed="false"><svg viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="7" rx="1.5"/><rect x="3.5" y="13" width="17" height="7" rx="1.5"/><path d="M7.5 7.5h.01M7.5 16.5h.01"/></svg><span>Server<small>VPS via SSH</small></span></button>
+  </div>
+  <p class="detected" id="detected"></p>
+
+  <h2>2. Ikuti langkahnya</h2>
+  <ol class="steps" id="steps"></ol>
+
+  <h2>3. Tunggu KlikStudio menyala</h2>
+  <div class="live" id="live" role="status" aria-live="polite">
+    <span class="dot" aria-hidden="true"></span>
+    <div class="tx"><b id="liveT">Menunggu perintah dijalankan…</b><span id="liveD">Halaman ini memeriksa komputer Anda setiap 2 detik.</span></div>
+    <a class="btn" id="open" href="#" hidden><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Buka KlikStudio</a>
+  </div>
+  <div class="next" id="next">
+    <b style="font:700 18px var(--fd)">Langkah berikutnya: aktifkan lisensi</b>
+    <ol>
+      <li>Di KlikStudio, salin <b>Klik ID</b> yang tampil di halaman Aktivasi.</li>
+      <li>Kirim Klik ID itu ke penjual — Anda akan menerima file lisensi.</li>
+      <li>Tempel atau pilih file lisensi tersebut, lalu buat akun pemilik. Selesai!</li>
+    </ol>
+  </div>
+
+  <h2>Butuh bantuan?</h2>
+  <details><summary>Perintahnya tidak jalan / muncul tulisan merah</summary><p>Pastikan perintah disalin utuh (pakai tombol <b>Salin</b>) dan komputer tersambung ke internet. Jalankan ulang perintah yang sama — penginstal aman diulang. Bila masih gagal, kirim tangkapan layar jendela terminal ke grup bantuan.</p></details>
+  <details><summary>Halaman ini tidak mendeteksi KlikStudio</summary><p>Bila terminal sudah menulis <b>KlikStudio siap!</b>, buka alamat yang tertulis di sana (mis. <code>http://127.0.0.1:47800/</code>). Beberapa browser membatasi halaman web memeriksa komputer Anda sendiri — KlikStudio tetap berjalan normal.</p></details>
+  <details><summary>Apakah aman? Data saya ke mana?</summary><p>KlikStudio berjalan sepenuhnya di komputer Anda dan hanya bisa dibuka dari komputer itu sendiri. Proyek, lisensi, dan Paket Anda tersimpan di folder <code>.klikstudio</code> di folder pengguna Anda.</p></details>
+  <details><summary>Memperbarui atau menghapus KlikStudio</summary><p>Memperbarui: jalankan ulang perintah pemasangan di atas — data Anda tetap aman.</p><p>Menghapus (data tetap disimpan):</p><p id="rmCmd"></p></details>
+  <p class="foot">KlikStudio 2.0.0 · sekali beli, terikat ke perangkat Anda · tanpa langganan</p>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<script>
+(() => {
+  const URL_BASE = 'https://klikhemat.github.io/klikstudio/';
+  const $ = (s) => document.querySelector(s);
+  const CMD = {
+    unix: `curl -fsSL ${URL_BASE}pasang.sh | bash`,
+    win: `irm ${URL_BASE}pasang.ps1 | iex`,
+    unixRm: `curl -fsSL ${URL_BASE}pasang.sh | bash -s -- --hapus`,
+    winRm: `$env:KLIK_HAPUS=1; irm ${URL_BASE}pasang.ps1 | iex`,
+  };
+  const COPY = '<svg viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="12" height="12" rx="2"/><path d="M15.5 8.5V5a1.5 1.5 0 0 0-1.5-1.5H5A1.5 1.5 0 0 0 3.5 5v9A1.5 1.5 0 0 0 5 15.5h3.5"/></svg>';
+  const cmdBox = (c) => `<div class="cmd"><code>${c}</code><button type="button" class="btn" data-copy="${c.replace(/"/g, '&quot;')}">${COPY}Salin perintah</button></div>`;
+  const STEPS = {
+    win: [
+      ['Buka PowerShell', 'Tekan tombol <kbd>Windows</kbd>, ketik <b>PowerShell</b>, lalu klik <b>Windows PowerShell</b>. Tidak perlu "Run as administrator".'],
+      ['Salin perintah ini', 'Klik <b>Salin perintah</b>.' + cmdBox(CMD.win)],
+      ['Tempel lalu tekan Enter', 'Di jendela PowerShell, klik kanan sekali untuk menempel, lalu tekan <kbd>Enter</kbd>. Tunggu sampai muncul tulisan hijau <b>KlikStudio siap!</b> — browser terbuka otomatis.'],
+    ],
+    mac: [
+      ['Buka Terminal', 'Tekan <kbd>⌘</kbd> + <kbd>Spasi</kbd>, ketik <b>Terminal</b>, lalu tekan <kbd>Enter</kbd>.'],
+      ['Salin perintah ini', 'Klik <b>Salin perintah</b>.' + cmdBox(CMD.unix)],
+      ['Tempel lalu tekan Enter', 'Di Terminal, tekan <kbd>⌘</kbd> + <kbd>V</kbd>, lalu <kbd>Enter</kbd>. Tunggu sampai muncul <b>KlikStudio siap!</b> — browser terbuka otomatis.'],
+    ],
+    linux: [
+      ['Buka Terminal', 'Tekan <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd> (atau cari <b>Terminal</b> di menu aplikasi).'],
+      ['Salin perintah ini', 'Klik <b>Salin perintah</b>.' + cmdBox(CMD.unix)],
+      ['Tempel lalu tekan Enter', 'Di Terminal, tekan <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd>, lalu <kbd>Enter</kbd>. Tunggu sampai muncul <b>KlikStudio siap!</b> — browser terbuka otomatis.'],
+    ],
+    vps: [
+      ['Masuk ke server lewat SSH', 'Dari laptop Anda: <kbd>ssh nama@alamat-server</kbd>. Server Linux apa pun (Ubuntu/Debian disarankan).'],
+      ['Jalankan perintah ini di server', cmdBox(CMD.unix)],
+      ['Buka dari laptop Anda', 'KlikStudio di server hanya bisa dibuka lewat jalur aman SSH. Terminal akan menuliskan perintah <b>ssh -L …</b> — jalankan di laptop, lalu buka alamat yang tertulis.'],
+    ],
+  };
+  function detect() {
+    const ua = navigator.userAgent, p = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || '';
+    if (/Win/i.test(p) || /Windows/.test(ua)) return 'win';
+    if (/Mac/i.test(p) && !/iPhone|iPad/.test(ua)) return 'mac';
+    if (/Linux/i.test(p) && !/Android/.test(ua)) return 'linux';
+    return null;
+  }
+  const NAME = { win: 'Windows', mac: 'Mac', linux: 'Linux', vps: 'server' };
+  function pick(os) {
+    document.querySelectorAll('[data-os]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.os === os)));
+    $('#steps').innerHTML = STEPS[os].map(([t, d], i) => `<li class="st"><span class="n">${i + 1}</span><div><b>${t}</b><p>${d}</p></div></li>`).join('');
+    $('#rmCmd').innerHTML = `<code>${os === 'win' ? CMD.winRm : CMD.unixRm}</code>`;
+    document.querySelectorAll('[data-copy]').forEach((b) => b.onclick = () => {
+      navigator.clipboard.writeText(b.dataset.copy).then(() => toast('Perintah tersalin — tempel di terminal.')).catch(() => toast('Pilih teks perintah lalu salin manual.'));
+    });
+  }
+  function toast(t) { const el = $('#toast'); el.textContent = t; el.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove('on'), 2600); }
+  document.querySelectorAll('[data-os]').forEach((b) => b.onclick = () => pick(b.dataset.os));
+  const os = detect();
+  $('#detected').textContent = os ? `Terdeteksi: ${NAME[os]}. Bukan? Pilih yang sesuai di atas.` : 'Pilih sistem operasi komputer Anda di atas.';
+  pick(os || 'win');
+
+  // Deteksi KlikStudio lokal di rentang port penginstal (47800–47809).
+  let found = false;
+  async function probe(port) {
+    const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 900);
+    try { const r = await fetch(`http://127.0.0.1:${port}/api/klik/state`, { signal: ctl.signal, cache: 'no-store' }); const j = await r.json(); return j && j.app === 'KlikStudio' && j.edisi === 'pelanggan' ? { port, ...j } : null; }
+    catch (_) { return null; } finally { clearTimeout(t); }
+  }
+  async function scan() {
+    if (found) return;
+    const res = (await Promise.all(Array.from({ length: 10 }, (_, i) => probe(47800 + i)))).filter(Boolean)[0];
+    if (!res) return;
+    found = true;
+    const link = `http://127.0.0.1:${res.port}/`;
+    $('#live').classList.add('on');
+    $('#liveT').textContent = 'KlikStudio sudah menyala!';
+    $('#liveD').textContent = `Versi ${res.versi || ''} · berjalan di ${link}`;
+    const a = $('#open'); a.href = link; a.hidden = false;
+    if (!res.lisensiOk) $('#next').classList.add('on');
+  }
+  scan(); setInterval(scan, 2000);
+})();
+</script>
+</body>
+</html>
