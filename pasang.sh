@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
-# Penginstal KlikStudio 2.0.0 — Linux, macOS, dan server (VPS).
+# Penginstal KlikStudio 3.0.0 — Linux, macOS, dan server (VPS).
 # Pakai:   curl -fsSL https://klikhemat.github.io/klikstudio/pasang.sh | bash
 # Hapus:   curl -fsSL https://klikhemat.github.io/klikstudio/pasang.sh | bash -s -- --hapus
 # Aman dijalankan ulang (untuk memperbarui). Tidak butuh sudo/administrator.
 set -euo pipefail
 
-VERSI="2.0.0"
+VERSI="3.0.0"
 URL="https://klikhemat.github.io/klikstudio/"
-PAKET="klikstudio-2.0.0.tar.gz"
+PAKET="klikstudio-3.0.0.tar.gz"
 NODE_VER="22.12.0"
 APP="${KLIK_APP:-$HOME/.klikstudio-app}"
 DATA="${KLIK_HOME:-$HOME/.klikstudio}"
@@ -109,7 +109,7 @@ if [ "$OS" = "Darwin" ]; then
 <plist version="1.0"><dict>
   <key>Label</key><string>id.klikstudio.app</string>
   <key>ProgramArguments</key><array><string>$NODE</string><string>$RELAY</string></array>
-  <key>EnvironmentVariables</key><dict><key>PORT</key><string>$PORT</string><key>HOST</key><string>127.0.0.1</string><key>KLIK_HOME</key><string>$DATA</string><key>KLIK_UNIT</key><string>$UNIT</string></dict>
+  <key>EnvironmentVariables</key><dict><key>PORT</key><string>$PORT</string><key>HOST</key><string>127.0.0.1</string><key>KLIK_HOME</key><string>$DATA</string><key>KLIK_UNIT</key><string>$UNIT</string><key>KLIK_MODE</key><string>launchd</string></dict>
   <key>RunAtLoad</key><true/><key>KeepAlive</key><true/>
   <key>StandardOutPath</key><string>$DATA/log/klikstudio.log</string><key>StandardErrorPath</key><string>$DATA/log/klikstudio.log</string>
 </dict></plist>
@@ -128,6 +128,7 @@ Environment=PORT=$PORT
 Environment=HOST=127.0.0.1
 Environment=KLIK_HOME=$DATA
 Environment=KLIK_UNIT=$UNIT
+Environment=KLIK_MODE=systemd
 WorkingDirectory=$APP/current/automation/relay
 ExecStart=$NODE $RELAY
 Restart=always
@@ -141,7 +142,7 @@ EOF
 fi
 if [ -z "$MODE" ]; then
   mkdir -p "$DATA/log"
-  PORT="$PORT" HOST=127.0.0.1 KLIK_HOME="$DATA" KLIK_UNIT="$UNIT" nohup "$NODE" "$RELAY" >>"$DATA/log/klikstudio.log" 2>&1 &
+  PORT="$PORT" HOST=127.0.0.1 KLIK_HOME="$DATA" KLIK_UNIT="$UNIT" KLIK_MODE=manual nohup "$NODE" "$RELAY" >>"$DATA/log/klikstudio.log" 2>&1 &
   echo $! > "$DATA/klikstudio.pid"; MODE="manual"
   info "Layanan otomatis tidak tersedia — KlikStudio dijalankan sekarang, tetapi perlu dijalankan ulang setelah komputer restart."
 fi
