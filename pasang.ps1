@@ -1,9 +1,9 @@
-# Penginstal KlikStudio 2.0.0 — Windows 10/11 (PowerShell). Tidak butuh hak administrator.
+# Penginstal KlikStudio 3.0.0 — Windows 10/11 (PowerShell). Tidak butuh hak administrator.
 # Pakai:   irm https://klikhemat.github.io/klikstudio/pasang.ps1 | iex
 # Hapus:   $env:KLIK_HAPUS=1; irm https://klikhemat.github.io/klikstudio/pasang.ps1 | iex
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
-$VERSI = '2.0.0'; $URL = 'https://klikhemat.github.io/klikstudio/'; $PAKET = 'klikstudio-2.0.0.tar.gz'; $NODE_VER = '22.12.0'
+$VERSI = '3.0.0'; $URL = 'https://klikhemat.github.io/klikstudio/'; $PAKET = 'klikstudio-3.0.0.tar.gz'; $NODE_VER = '22.12.0'
 $APP = if ($env:KLIK_APP) { $env:KLIK_APP } else { Join-Path $env:LOCALAPPDATA 'KlikStudio' }
 $DATA = if ($env:KLIK_HOME) { $env:KLIK_HOME } else { Join-Path $env:USERPROFILE '.klikstudio' }
 $TASK = 'KlikStudio'
@@ -13,7 +13,7 @@ function Ok($t) { Write-Host "   v $t" -ForegroundColor Green }
 function Info($t) { Write-Host "   $t" -ForegroundColor DarkGray }
 function Fail($t, $h) { Write-Host ""; Write-Host "   x $t" -ForegroundColor Red; if ($h) { Write-Host "   $h" }; throw $t }
 function Get-File($src, $dst) { if ($src -like 'file:*') { Copy-Item ([Uri]$src).LocalPath $dst } else { Invoke-WebRequest -UseBasicParsing -Uri $src -OutFile $dst } }
-function Stop-Klik { Stop-ScheduledTask -TaskName $TASK -ErrorAction SilentlyContinue; $pf = Join-Path $DATA 'klikstudio.pid'; if (Test-Path $pf) { Stop-Process -Id (Get-Content $pf) -Force -ErrorAction SilentlyContinue; Remove-Item $pf -Force } }
+function Stop-Klik { Stop-ScheduledTask -TaskName $TASK -ErrorAction SilentlyContinue; Get-CimInstance Win32_Process -ErrorAction SilentlyContinue | Where-Object { $_.CommandLine -and $_.CommandLine -like "*$APP*" -and $_.ProcessId -ne $PID } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }; $pf = Join-Path $DATA 'klikstudio.pid'; if (Test-Path $pf) { Stop-Process -Id (Get-Content $pf) -Force -ErrorAction SilentlyContinue; Remove-Item $pf -Force } }
 
 if ($env:KLIK_HAPUS) {
   Stop-Klik; Unregister-ScheduledTask -TaskName $TASK -Confirm:$false -ErrorAction SilentlyContinue
@@ -71,7 +71,8 @@ Step 5 'Memasang agar menyala otomatis'
 $RELAY = Join-Path $DEST 'automation\relay\relay.js'
 New-Item -ItemType Directory -Force (Join-Path $DATA 'log') | Out-Null
 $cmd = Join-Path $APP 'jalankan.cmd'
-Set-Content $cmd "@echo off`r`nset PORT=$PORT`r`nset HOST=127.0.0.1`r`nset KLIK_HOME=$DATA`r`nset KLIK_UNIT=$TASK`r`n`"$NODE`" `"$RELAY`" >> `"$DATA\log\klikstudio.log`" 2>&1"
+# Berulang: bila KlikStudio berhenti (mis. setelah pembaruan otomatis), jalankan lagi dari versi terbaru di current.txt.
+Set-Content $cmd "@echo off`r`nset PORT=$PORT`r`nset HOST=127.0.0.1`r`nset KLIK_HOME=$DATA`r`nset KLIK_UNIT=$TASK`r`nset KLIK_MODE=task`r`n:ulang`r`nset /p CUR=<`"$APP\current.txt`"`r`n`"$NODE`" `"%CUR%\automation\relay\relay.js`" >> `"$DATA\log\klikstudio.log`" 2>&1`r`ntimeout /t 2 /nobreak >nul`r`ngoto ulang"
 $vbs = Join-Path $APP 'jalankan.vbs'
 Set-Content $vbs "CreateObject(`"WScript.Shell`").Run `"cmd /c `"`"$cmd`"`"`", 0, False"
 $act = New-ScheduledTaskAction -Execute 'wscript.exe' -Argument "`"$vbs`""
