@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
-# Penginstal KlikStudio 3.0.6 — Linux, macOS, dan server (VPS).
+# Penginstal KlikStudio 3.0.7 — Linux, macOS, dan server (VPS).
 # Pakai:   curl -fsSL https://klikhemat.github.io/klikstudio/pasang.sh | bash
 # Hapus:   curl -fsSL https://klikhemat.github.io/klikstudio/pasang.sh | bash -s -- --hapus
 # Aman dijalankan ulang (untuk memperbarui). Tidak butuh sudo/administrator.
 set -euo pipefail
 
-VERSI="3.0.6"
+VERSI="3.0.7"
 URL="https://klikhemat.github.io/klikstudio/"
-PAKET="klikstudio-3.0.6.tar.gz"
+PAKET="klikstudio-3.0.7.tar.gz"
 NODE_VER="22.12.0"
 APP="${KLIK_APP:-$HOME/.klikstudio-app}"
 DATA="${KLIK_HOME:-$HOME/.klikstudio}"
@@ -159,6 +159,16 @@ printf '{"versi":"%s","port":%s,"lokasi":"%s","mode":"%s","dipasang":"%s"}\n' "$
 ok "KlikStudio menjawab di port $PORT"
 
 LINK="http://127.0.0.1:$PORT/"
+# Pintasan di Desktop (ikon KlikStudio) — sekali klik untuk membuka aplikasi
+if [ "$OS" = "Darwin" ]; then
+  printf '<?xml version="1.0" encoding="UTF-8"?>\n<plist version="1.0"><dict><key>URL</key><string>%s</string></dict></plist>\n' "$LINK" > "$HOME/Desktop/KlikStudio.webloc" 2>/dev/null && ok "Pintasan KlikStudio dibuat di Desktop"
+elif [ -z "${SSH_CONNECTION:-}" ]; then
+  ICON="$APP/current/klik/ikon.png"
+  ENTRY="[Desktop Entry]\nType=Application\nName=KlikStudio\nComment=Buka KlikStudio ($LINK)\nExec=xdg-open $LINK\nIcon=$ICON\nTerminal=false\nCategories=Graphics;AudioVideo;\n"
+  mkdir -p "$HOME/.local/share/applications" && printf "$ENTRY" > "$HOME/.local/share/applications/klikstudio.desktop"
+  DESK="$(xdg-user-dir DESKTOP 2>/dev/null || echo "$HOME/Desktop")"
+  if [ -d "$DESK" ]; then printf "$ENTRY" > "$DESK/KlikStudio.desktop"; chmod +x "$DESK/KlikStudio.desktop"; gio set "$DESK/KlikStudio.desktop" metadata::trusted true 2>/dev/null || true; ok "Pintasan KlikStudio dibuat di Desktop & menu aplikasi"; fi
+fi
 printf "\n${c_g}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${c_0}\n"
 printf "  ${c_b}KlikStudio siap!${c_0}  Buka:  ${c_b}%s${c_0}\n" "$LINK"
 printf "  Halaman panduan juga mendeteksinya otomatis.\n"
