@@ -1,0 +1,452 @@
+PUSTAKA BENTUK KLIKSTUDIO — sumber & lisensi aset
+
+Model 3D: lisensi CC0 1.0 (domain publik) dari Poly Pizza (poly.pizza) — bebas dipakai, diubah, dan dijual tanpa atribusi. Dicantumkan sebagai penghargaan.
+Ilustrasi 2D: Microsoft Fluent Emoji (lisensi MIT, Copyright (c) Microsoft Corporation, https://github.com/microsoft/fluentui-emoji)
+dan Google Noto Emoji (Apache License 2.0, https://github.com/googlefonts/noto-emoji).
+
+MIT License — Copyright (c) Microsoft Corporation.
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Apache License 2.0 — Noto Emoji: Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0). Distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.
+
+Rincian per benda:
+kucing: "Cat" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/qKICY6xla2
+kucing (2D): fluent-emoji-flat:cat — MIT (Microsoft Fluent Emoji)
+anjing: "Shiba Inu" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/y4wdQpg767
+anjing (2D): fluent-emoji-flat:dog — MIT (Microsoft Fluent Emoji)
+ayam: "KFC chicken" oleh hat_my_guy — CC0 1.0 — https://poly.pizza/m/jDL5xaRNO4
+ayam (2D): fluent-emoji-flat:chicken — MIT (Microsoft Fluent Emoji)
+sapi: "Cow" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/5XSc2Fka3F
+sapi (2D): fluent-emoji-flat:cow — MIT (Microsoft Fluent Emoji)
+kambing: "Cow" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/26zM1outCr
+kambing (2D): fluent-emoji-flat:goat — MIT (Microsoft Fluent Emoji)
+kuda: "Horse" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/qvTrSG9pZF
+kuda (2D): fluent-emoji-flat:horse — MIT (Microsoft Fluent Emoji)
+domba: "Sheep" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/C39AUXUUes
+domba (2D): fluent-emoji-flat:ewe — MIT (Microsoft Fluent Emoji)
+babi: "Pig" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/TNvG3QUFlp
+babi (2D): fluent-emoji-flat:pig — MIT (Microsoft Fluent Emoji)
+ikan: "Fish" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/BEcU9rjiAq
+ikan (2D): fluent-emoji-flat:fish — MIT (Microsoft Fluent Emoji)
+gurita: "Dead Octopus" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/Z6O59Ps7CW
+gurita (2D): fluent-emoji-flat:octopus — MIT (Microsoft Fluent Emoji)
+hiu: "Shark" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/AyHTK3zUSG
+hiu (2D): fluent-emoji-flat:shark — MIT (Microsoft Fluent Emoji)
+paus: "Whale" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/JGFwp6xWgk
+paus (2D): fluent-emoji-flat:whale — MIT (Microsoft Fluent Emoji)
+lumba-lumba: "Dolphin" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/3LzFgI3GLO
+lumba-lumba (2D): fluent-emoji-flat:dolphin — MIT (Microsoft Fluent Emoji)
+burung: "Bird" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/gYYC0gYMnw
+burung (2D): noto:bird — Apache-2.0 (Google Noto Emoji)
+elang (2D): fluent-emoji-flat:eagle — MIT (Microsoft Fluent Emoji)
+bebek: "Rubber Duck" oleh CreativeTrio — CC0 1.0 — https://poly.pizza/m/oH3dEdlDpB
+bebek (2D): fluent-emoji-flat:duck — MIT (Microsoft Fluent Emoji)
+gajah (2D): fluent-emoji-flat:elephant — MIT (Microsoft Fluent Emoji)
+harimau (2D): fluent-emoji-flat:tiger — MIT (Microsoft Fluent Emoji)
+singa (2D): fluent-emoji-flat:lion — MIT (Microsoft Fluent Emoji)
+monyet (2D): fluent-emoji-flat:monkey — MIT (Microsoft Fluent Emoji)
+ular: "Snake" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/x9x0viZs8V
+ular (2D): fluent-emoji-flat:snake — MIT (Microsoft Fluent Emoji)
+buaya (2D): fluent-emoji-flat:crocodile — MIT (Microsoft Fluent Emoji)
+kura-kura (2D): fluent-emoji-flat:turtle — MIT (Microsoft Fluent Emoji)
+kelinci (2D): fluent-emoji-flat:rabbit — MIT (Microsoft Fluent Emoji)
+kupu-kupu (2D): fluent-emoji-flat:butterfly — MIT (Microsoft Fluent Emoji)
+lebah: "Bee" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/HvfIku26CK
+lebah (2D): noto:honeybee — Apache-2.0 (Google Noto Emoji)
+semut (2D): fluent-emoji-flat:ant — MIT (Microsoft Fluent Emoji)
+laba-laba: "Spider" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/yRYJiAJyiM
+laba-laba (2D): fluent-emoji-flat:spider — MIT (Microsoft Fluent Emoji)
+katak: "Frog" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/9Z2V8fpazF
+katak (2D): fluent-emoji-flat:frog — MIT (Microsoft Fluent Emoji)
+rusa: "Stag" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/tQdzbZ1Cmw
+rusa (2D): fluent-emoji-flat:deer — MIT (Microsoft Fluent Emoji)
+beruang (2D): fluent-emoji-flat:bear — MIT (Microsoft Fluent Emoji)
+penguin (2D): fluent-emoji-flat:penguin — MIT (Microsoft Fluent Emoji)
+unta (2D): fluent-emoji-flat:camel — MIT (Microsoft Fluent Emoji)
+jerapah (2D): fluent-emoji-flat:giraffe — MIT (Microsoft Fluent Emoji)
+zebra: "Zebra" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/iclPBR6SBZ
+zebra (2D): fluent-emoji-flat:zebra — MIT (Microsoft Fluent Emoji)
+tikus: "Rat" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/iltq5bVNaV
+tikus (2D): fluent-emoji-flat:mouse — MIT (Microsoft Fluent Emoji)
+kepiting (2D): fluent-emoji-flat:crab — MIT (Microsoft Fluent Emoji)
+komodo: "Apatosaurus" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/fvo0x8Zk3z
+komodo (2D): fluent-emoji-flat:lizard — MIT (Microsoft Fluent Emoji)
+dinosaurus: "T-Rex" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/UYtneO5FpF
+dinosaurus (2D): fluent-emoji-flat:t-rex — MIT (Microsoft Fluent Emoji)
+burung-hantu (2D): fluent-emoji-flat:owl — MIT (Microsoft Fluent Emoji)
+kelelawar: "Bat" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/hNO9XvjlKa
+kelelawar (2D): fluent-emoji-flat:bat — MIT (Microsoft Fluent Emoji)
+sapi-perah: "Cow" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/5XSc2Fka3F
+sapi-perah (2D): fluent-emoji-flat:cow — MIT (Microsoft Fluent Emoji)
+nasi (2D): noto:cooked-rice — Apache-2.0 (Google Noto Emoji)
+mie: "Bowl Broth" oleh Kenney — CC0 1.0 — https://poly.pizza/m/gXGh0YtJ4W
+mie (2D): fluent-emoji-flat:steaming-bowl — MIT (Microsoft Fluent Emoji)
+roti: "Loaf Round" oleh Kenney — CC0 1.0 — https://poly.pizza/m/4BiXgXnxTY
+roti (2D): fluent-emoji-flat:bread — MIT (Microsoft Fluent Emoji)
+burger: "Burger" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/Jb6JuSjNYy
+burger (2D): fluent-emoji-flat:hamburger — MIT (Microsoft Fluent Emoji)
+pizza: "Pizza" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/XmmG0uImLL
+pizza (2D): fluent-emoji-flat:pizza — MIT (Microsoft Fluent Emoji)
+apel: "Apple" oleh Kenney — CC0 1.0 — https://poly.pizza/m/o4Of5itnxB
+apel (2D): fluent-emoji-flat:red-apple — MIT (Microsoft Fluent Emoji)
+pisang: "Banana" oleh Kenney — CC0 1.0 — https://poly.pizza/m/5Z07I9KMob
+pisang (2D): fluent-emoji-flat:banana — MIT (Microsoft Fluent Emoji)
+jeruk: "Orange" oleh Kenney — CC0 1.0 — https://poly.pizza/m/UnygaDfm1J
+jeruk (2D): fluent-emoji-flat:tangerine — MIT (Microsoft Fluent Emoji)
+semangka: "Watermelon" oleh Kenney — CC0 1.0 — https://poly.pizza/m/lJIfjMl47l
+semangka (2D): fluent-emoji-flat:watermelon — MIT (Microsoft Fluent Emoji)
+nanas: "Pineapple" oleh Kenney — CC0 1.0 — https://poly.pizza/m/VFFBOLXqB2
+nanas (2D): fluent-emoji-flat:pineapple — MIT (Microsoft Fluent Emoji)
+anggur: "Grapes" oleh Kenney — CC0 1.0 — https://poly.pizza/m/pYmJK53X4v
+anggur (2D): fluent-emoji-flat:grapes — MIT (Microsoft Fluent Emoji)
+stroberi (2D): fluent-emoji-flat:strawberry — MIT (Microsoft Fluent Emoji)
+cangkir-kopi: "Cup Tea" oleh Kenney — CC0 1.0 — https://poly.pizza/m/M2sVC8jbmi
+cangkir-kopi (2D): fluent-emoji-flat:hot-beverage — MIT (Microsoft Fluent Emoji)
+gelas-teh: "Cup Tea" oleh Kenney — CC0 1.0 — https://poly.pizza/m/M2sVC8jbmi
+gelas-teh (2D): noto:teacup-without-handle — Apache-2.0 (Google Noto Emoji)
+gelas-susu: "Carton" oleh Kenney — CC0 1.0 — https://poly.pizza/m/T2QjC2ZQya
+gelas-susu (2D): fluent-emoji-flat:glass-of-milk — MIT (Microsoft Fluent Emoji)
+botol-air: "Water Bottle" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/KpxDpidn1Z
+telur: "Egg" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/ngjyRi84lk
+telur (2D): fluent-emoji-flat:egg — MIT (Microsoft Fluent Emoji)
+paha-ayam: "Chicken Leg" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/Ed5NPaeT2N
+paha-ayam (2D): fluent-emoji-flat:poultry-leg — MIT (Microsoft Fluent Emoji)
+kue: "Cake Birthday" oleh Kenney — CC0 1.0 — https://poly.pizza/m/38GEFBlOXw
+kue (2D): fluent-emoji-flat:birthday-cake — MIT (Microsoft Fluent Emoji)
+donat: "Donut" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/UQRRrsP3wj
+donat (2D): fluent-emoji-flat:doughnut — MIT (Microsoft Fluent Emoji)
+es-krim: "Ice Cream" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/iZiAPq7Sne
+es-krim (2D): fluent-emoji-flat:soft-ice-cream — MIT (Microsoft Fluent Emoji)
+permen (2D): fluent-emoji-flat:candy — MIT (Microsoft Fluent Emoji)
+coklat: "Candy Bar Wrapper" oleh Kenney — CC0 1.0 — https://poly.pizza/m/ZeJW3KyeTH
+coklat (2D): fluent-emoji-flat:chocolate-bar — MIT (Microsoft Fluent Emoji)
+wortel: "Carrot" oleh Kay Lousberg — CC0 1.0 — https://poly.pizza/m/ZfDTFZ7YOy
+wortel (2D): fluent-emoji-flat:carrot — MIT (Microsoft Fluent Emoji)
+tomat: "Tomato" oleh Kay Lousberg — CC0 1.0 — https://poly.pizza/m/EVTveOjwHG
+tomat (2D): fluent-emoji-flat:tomato — MIT (Microsoft Fluent Emoji)
+cabai: "Pepper" oleh Kenney — CC0 1.0 — https://poly.pizza/m/eDdosZ3E72
+cabai (2D): fluent-emoji-flat:hot-pepper — MIT (Microsoft Fluent Emoji)
+kentang: "Potato" oleh Kay Lousberg — CC0 1.0 — https://poly.pizza/m/acwBoZQNdm
+kentang (2D): fluent-emoji-flat:potato — MIT (Microsoft Fluent Emoji)
+jagung: "Corn" oleh Kenney — CC0 1.0 — https://poly.pizza/m/NaEnzEW0JQ
+jagung (2D): fluent-emoji-flat:ear-of-corn — MIT (Microsoft Fluent Emoji)
+brokoli: "Broccoli" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/6exp0qAEVd
+brokoli (2D): fluent-emoji-flat:broccoli — MIT (Microsoft Fluent Emoji)
+keju: "Cheese" oleh Kay Lousberg — CC0 1.0 — https://poly.pizza/m/PzVtWHjNRj
+keju (2D): fluent-emoji-flat:cheese-wedge — MIT (Microsoft Fluent Emoji)
+kentang-goreng: "Chips" oleh CreativeTrio — CC0 1.0 — https://poly.pizza/m/uF1dGn3HXi
+kentang-goreng (2D): fluent-emoji-flat:french-fries — MIT (Microsoft Fluent Emoji)
+sate: "Skewer Vegetables" oleh Kenney — CC0 1.0 — https://poly.pizza/m/nc8j1mYNwJ
+sate (2D): fluent-emoji-flat:oden — MIT (Microsoft Fluent Emoji)
+kelapa: "Coconut Half" oleh Kenney — CC0 1.0 — https://poly.pizza/m/ufT2tXnLFc
+kelapa (2D): fluent-emoji-flat:coconut — MIT (Microsoft Fluent Emoji)
+piring: "Plate" oleh Kay Lousberg — CC0 1.0 — https://poly.pizza/m/rTXpwR22g1
+piring (2D): fluent-emoji-flat:fork-and-knife-with-plate — MIT (Microsoft Fluent Emoji)
+soda: "Soda Can" oleh Kenney — CC0 1.0 — https://poly.pizza/m/KOLcdOATw6
+soda (2D): fluent-emoji-flat:cup-with-straw — MIT (Microsoft Fluent Emoji)
+madu: "Honey" oleh Kenney — CC0 1.0 — https://poly.pizza/m/p92t5dG8Zd
+madu (2D): fluent-emoji-flat:honey-pot — MIT (Microsoft Fluent Emoji)
+wajan: "Frying Pan" oleh Kenney — CC0 1.0 — https://poly.pizza/m/FO8QPv001K
+wajan (2D): fluent-emoji-flat:cooking — MIT (Microsoft Fluent Emoji)
+panci: "Cooking Pot" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/jAUb3FoCN7
+panci (2D): fluent-emoji-flat:pot-of-food — MIT (Microsoft Fluent Emoji)
+kursi: "Chair" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/iMNqRzPwwe
+kursi (2D): fluent-emoji-flat:chair — MIT (Microsoft Fluent Emoji)
+meja: "Small Table" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/rAEBvfb1FT
+meja-kerja: "Desk" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/V86Go2rlnq
+sofa: "Couch Medium" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/mWgQ94zhDZ
+sofa (2D): fluent-emoji-flat:couch-and-lamp — MIT (Microsoft Fluent Emoji)
+kasur: "Bed Single" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/ianC28eMOF
+kasur (2D): fluent-emoji-flat:bed — MIT (Microsoft Fluent Emoji)
+lemari: "Drawer" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/N3ERi89OeO
+lampu-meja: "Light Desk" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/uJDWrSJGVH
+lampu-lantai: "Light Stand" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/9L6lLUl9sD
+jam-dinding: "Timer" oleh scaranto — CC0 1.0 — https://poly.pizza/m/wZOaCBBiJ9
+jam-dinding (2D): fluent-emoji-flat:mantelpiece-clock — MIT (Microsoft Fluent Emoji)
+tv: "Television" oleh Kenney — CC0 1.0 — https://poly.pizza/m/9trLeWoBek
+tv (2D): fluent-emoji-flat:television — MIT (Microsoft Fluent Emoji)
+kulkas: "Kitchen Fridge Large" oleh Kenney — CC0 1.0 — https://poly.pizza/m/McgsrFB5x6
+kipas: "Desk Fan" oleh CreativeTrio — CC0 1.0 — https://poly.pizza/m/OlTLyyXoXY
+pintu: "Door" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/a948jjnuaL
+pintu (2D): fluent-emoji-flat:door — MIT (Microsoft Fluent Emoji)
+jendela: "Window Small" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/n88WAcjzTv
+jendela (2D): fluent-emoji-flat:window — MIT (Microsoft Fluent Emoji)
+tanaman-pot: "Houseplant" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/IBLX2Jz90O
+tanaman-pot (2D): fluent-emoji-flat:potted-plant — MIT (Microsoft Fluent Emoji)
+buku: "Book" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/LC0w7VI75u
+buku (2D): fluent-emoji-flat:blue-book — MIT (Microsoft Fluent Emoji)
+tumpukan-buku (2D): fluent-emoji-flat:books — MIT (Microsoft Fluent Emoji)
+pensil (2D): fluent-emoji-flat:pencil — MIT (Microsoft Fluent Emoji)
+gunting: "Scissors" oleh MilkAndBanana — CC0 1.0 — https://poly.pizza/m/bPoDmWdmdj
+gunting (2D): fluent-emoji-flat:scissors — MIT (Microsoft Fluent Emoji)
+gembok: "Padlock" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/2ZSHgKVr3F
+gembok (2D): fluent-emoji-flat:locked — MIT (Microsoft Fluent Emoji)
+kunci: "Key" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/dZzratHeeG
+kunci (2D): fluent-emoji-flat:key — MIT (Microsoft Fluent Emoji)
+kardus: "Box" oleh Kenney — CC0 1.0 — https://poly.pizza/m/HvjissDrdr
+kardus (2D): fluent-emoji-flat:package — MIT (Microsoft Fluent Emoji)
+tas: "Backpack" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/vF7TuXCPDH
+tas (2D): fluent-emoji-flat:backpack — MIT (Microsoft Fluent Emoji)
+koper (2D): fluent-emoji-flat:luggage — MIT (Microsoft Fluent Emoji)
+payung: "Closed Umbrella" oleh CreativeTrio — CC0 1.0 — https://poly.pizza/m/o0CUgpt8pm
+payung (2D): fluent-emoji-flat:umbrella — MIT (Microsoft Fluent Emoji)
+sepatu (2D): noto:running-shoe — Apache-2.0 (Google Noto Emoji)
+kacamata: "Glasses" oleh iPoly3D — CC0 1.0 — https://poly.pizza/m/j3xPyO1mvt
+kacamata (2D): fluent-emoji-flat:glasses — MIT (Microsoft Fluent Emoji)
+topi: "Hat Stylised" oleh hat_my_guy — CC0 1.0 — https://poly.pizza/m/lNN3PlrjSa
+topi (2D): fluent-emoji-flat:billed-cap — MIT (Microsoft Fluent Emoji)
+kaos (2D): fluent-emoji-flat:t-shirt — MIT (Microsoft Fluent Emoji)
+cermin: "Mirror" oleh Isa Lousberg — CC0 1.0 — https://poly.pizza/m/2WQIUVj5qr
+cermin (2D): fluent-emoji-flat:mirror — MIT (Microsoft Fluent Emoji)
+ember: "Bucket" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/83obI9bNun
+ember (2D): fluent-emoji-flat:bucket — MIT (Microsoft Fluent Emoji)
+sapu: "Witch Broom" oleh MiniPoly — CC0 1.0 — https://poly.pizza/m/gwE8397gO3
+sapu (2D): fluent-emoji-flat:broom — MIT (Microsoft Fluent Emoji)
+toilet: "Toilet" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/WAu50yGFVt
+toilet (2D): fluent-emoji-flat:toilet — MIT (Microsoft Fluent Emoji)
+bak-mandi: "Bathtub" oleh Kenney — CC0 1.0 — https://poly.pizza/m/kVFRyNEn4F
+bak-mandi (2D): fluent-emoji-flat:bathtub — MIT (Microsoft Fluent Emoji)
+rak-buku: "Bookcase with Books" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/tACDGJ4CGW
+rak-buku (2D): fluent-emoji-flat:books — MIT (Microsoft Fluent Emoji)
+tempat-sampah: "Trashcan Large" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/eYNKnGlhon
+tempat-sampah (2D): fluent-emoji-flat:wastebasket — MIT (Microsoft Fluent Emoji)
+lilin: "Candles" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/AnzHB44wlW
+lilin (2D): fluent-emoji-flat:candle — MIT (Microsoft Fluent Emoji)
+amplop (2D): fluent-emoji-flat:envelope — MIT (Microsoft Fluent Emoji)
+map: "Folder" oleh reyshapes — CC0 1.0 — https://poly.pizza/m/emdPCRNhTX
+map (2D): fluent-emoji-flat:file-folder — MIT (Microsoft Fluent Emoji)
+hp: "Phone" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/k2kgBepoMU
+hp (2D): fluent-emoji-flat:mobile-phone — MIT (Microsoft Fluent Emoji)
+laptop: "Laptop" oleh Kenney — CC0 1.0 — https://poly.pizza/m/GnbwSUiVty
+laptop (2D): fluent-emoji-flat:laptop — MIT (Microsoft Fluent Emoji)
+monitor: "Television" oleh Kenney — CC0 1.0 — https://poly.pizza/m/9trLeWoBek
+monitor (2D): fluent-emoji-flat:desktop-computer — MIT (Microsoft Fluent Emoji)
+keyboard (2D): fluent-emoji-flat:keyboard — MIT (Microsoft Fluent Emoji)
+kamera (2D): fluent-emoji-flat:camera — MIT (Microsoft Fluent Emoji)
+mikrofon: "Mic" oleh iPoly3D — CC0 1.0 — https://poly.pizza/m/yqbacXdPsg
+mikrofon (2D): fluent-emoji-flat:microphone — MIT (Microsoft Fluent Emoji)
+headphone: "Headphones" oleh CreativeTrio — CC0 1.0 — https://poly.pizza/m/PSsWSIAYIL
+headphone (2D): fluent-emoji-flat:headphone — MIT (Microsoft Fluent Emoji)
+speaker (2D): fluent-emoji-flat:speaker-high-volume — MIT (Microsoft Fluent Emoji)
+baterai: "Battery" oleh hat_my_guy — CC0 1.0 — https://poly.pizza/m/AnhRmF6bYL
+baterai (2D): fluent-emoji-flat:battery — MIT (Microsoft Fluent Emoji)
+bohlam (2D): fluent-emoji-flat:light-bulb — MIT (Microsoft Fluent Emoji)
+robot: "Animated Robot" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/QCm7qe9uNJ
+robot (2D): fluent-emoji-flat:robot — MIT (Microsoft Fluent Emoji)
+satelit (2D): fluent-emoji-flat:satellite — MIT (Microsoft Fluent Emoji)
+roket: "Rocket" oleh hat_my_guy — CC0 1.0 — https://poly.pizza/m/9awwTQWYux
+roket (2D): fluent-emoji-flat:rocket — MIT (Microsoft Fluent Emoji)
+jam-tangan (2D): fluent-emoji-flat:watch — MIT (Microsoft Fluent Emoji)
+stik-game (2D): fluent-emoji-flat:video-game — MIT (Microsoft Fluent Emoji)
+printer: "Printer" oleh CreativeTrio — CC0 1.0 — https://poly.pizza/m/77K2TCL5Lz
+printer (2D): fluent-emoji-flat:printer — MIT (Microsoft Fluent Emoji)
+radio: "Radio" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/TPqvwkyWdV
+radio (2D): fluent-emoji-flat:radio — MIT (Microsoft Fluent Emoji)
+telepon (2D): fluent-emoji-flat:telephone — MIT (Microsoft Fluent Emoji)
+tv-jadul (2D): fluent-emoji-flat:television — MIT (Microsoft Fluent Emoji)
+megafon (2D): fluent-emoji-flat:megaphone — MIT (Microsoft Fluent Emoji)
+panel-surya: "Solar Panel Ground" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/LbGiYP5iJu
+mobil: "Sports Car" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/1mkmFkAz5v
+mobil (2D): fluent-emoji-flat:automobile — MIT (Microsoft Fluent Emoji)
+motor: "Cartoony Purple Motorcycle" oleh AliceCassie — CC0 1.0 — https://poly.pizza/m/j20srJUjpB
+motor (2D): fluent-emoji-flat:motorcycle — MIT (Microsoft Fluent Emoji)
+sepeda (2D): fluent-emoji-flat:bicycle — MIT (Microsoft Fluent Emoji)
+bus (2D): fluent-emoji-flat:bus — MIT (Microsoft Fluent Emoji)
+truk: "Truck" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/cXw6oiFtZ8
+truk (2D): fluent-emoji-flat:delivery-truck — MIT (Microsoft Fluent Emoji)
+kereta: "Locomotive Front" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/WY84FHug9s
+kereta (2D): fluent-emoji-flat:train — MIT (Microsoft Fluent Emoji)
+pesawat (2D): fluent-emoji-flat:airplane — MIT (Microsoft Fluent Emoji)
+kapal: "Ship" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/mEQj2wZ3GC
+kapal (2D): fluent-emoji-flat:ship — MIT (Microsoft Fluent Emoji)
+perahu: "Boat" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/5UEl54KsuC
+perahu (2D): fluent-emoji-flat:motor-boat — MIT (Microsoft Fluent Emoji)
+helikopter: "Helicopter" oleh kazuma — CC0 1.0 — https://poly.pizza/m/EQJ2MECUbx
+helikopter (2D): fluent-emoji-flat:helicopter — MIT (Microsoft Fluent Emoji)
+ambulans (2D): fluent-emoji-flat:ambulance — MIT (Microsoft Fluent Emoji)
+mobil-polisi: "Police Car" oleh Kay Lousberg — CC0 1.0 — https://poly.pizza/m/Uj7i2vlmir
+mobil-polisi (2D): fluent-emoji-flat:police-car — MIT (Microsoft Fluent Emoji)
+taksi: "Taxi" oleh Kay Lousberg — CC0 1.0 — https://poly.pizza/m/u5PhZQ35XG
+taksi (2D): fluent-emoji-flat:taxi — MIT (Microsoft Fluent Emoji)
+skuter: "Cartoony Purple Motorcycle" oleh AliceCassie — CC0 1.0 — https://poly.pizza/m/j20srJUjpB
+skuter (2D): fluent-emoji-flat:motor-scooter — MIT (Microsoft Fluent Emoji)
+mobil-sport: "Sports Car" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/Gzj704DXdr
+mobil-sport (2D): fluent-emoji-flat:racing-car — MIT (Microsoft Fluent Emoji)
+traktor (2D): fluent-emoji-flat:tractor — MIT (Microsoft Fluent Emoji)
+becak: "Cart" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/l7bDe7ak6j
+rumah: "House" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/RSwoYSLblu
+rumah (2D): fluent-emoji-flat:house — MIT (Microsoft Fluent Emoji)
+gedung: "Large Building" oleh Kenney — CC0 1.0 — https://poly.pizza/m/ppwtREejXg
+gedung (2D): fluent-emoji-flat:office-building — MIT (Microsoft Fluent Emoji)
+toko: "Building" oleh Kay Lousberg — CC0 1.0 — https://poly.pizza/m/qOhhGLftam
+toko (2D): fluent-emoji-flat:convenience-store — MIT (Microsoft Fluent Emoji)
+sekolah: "Town House" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/imVkxz7oZD
+sekolah (2D): fluent-emoji-flat:school — MIT (Microsoft Fluent Emoji)
+rumah-sakit (2D): fluent-emoji-flat:hospital — MIT (Microsoft Fluent Emoji)
+masjid (2D): fluent-emoji-flat:mosque — MIT (Microsoft Fluent Emoji)
+gereja: "Church" oleh CreativeTrio — CC0 1.0 — https://poly.pizza/m/GHzPfvoyzX
+gereja (2D): fluent-emoji-flat:church — MIT (Microsoft Fluent Emoji)
+menara: "Tower" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/iuMDwgTRMU
+menara (2D): fluent-emoji-flat:tokyo-tower — MIT (Microsoft Fluent Emoji)
+jembatan: "Small Bridge" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/j4KsIuJYnq
+jembatan (2D): fluent-emoji-flat:bridge-at-night — MIT (Microsoft Fluent Emoji)
+pabrik: "Structure" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/ilWoURnbZW
+pabrik (2D): fluent-emoji-flat:factory — MIT (Microsoft Fluent Emoji)
+gudang: "Fantasy Stable" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/qhNQSOGGbi
+kastil: "Castle" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/opTOmcN3o9
+kastil (2D): fluent-emoji-flat:castle — MIT (Microsoft Fluent Emoji)
+mercusuar: "Watch Tower" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/cMxuj2gt7D
+mercusuar (2D): noto:lighthouse — Apache-2.0 (Google Noto Emoji)
+tenda: "Tent" oleh Kenney — CC0 1.0 — https://poly.pizza/m/LrTs3hVGXv
+tenda (2D): fluent-emoji-flat:tent — MIT (Microsoft Fluent Emoji)
+kincir-angin: "Windmill" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/WUbU1Nct2W
+pom-bensin (2D): fluent-emoji-flat:fuel-pump — MIT (Microsoft Fluent Emoji)
+bank: "Building" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/ZSYgIuHfYb
+bank (2D): fluent-emoji-flat:bank — MIT (Microsoft Fluent Emoji)
+stadion: "Colosseum" oleh CreativeTrio — CC0 1.0 — https://poly.pizza/m/83ftBPyiSf
+stadion (2D): fluent-emoji-flat:stadium — MIT (Microsoft Fluent Emoji)
+candi (2D): fluent-emoji-flat:hindu-temple — MIT (Microsoft Fluent Emoji)
+air-mancur: "Town Center Second Age" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/sPY1OPVCAX
+air-mancur (2D): fluent-emoji-flat:fountain — MIT (Microsoft Fluent Emoji)
+lampu-jalan: "Streetlight" oleh Kay Lousberg — CC0 1.0 — https://poly.pizza/m/vPFSLYh6sg
+rambu: "Traffic Light" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/lg9AKWejnF
+rambu (2D): fluent-emoji-flat:vertical-traffic-light — MIT (Microsoft Fluent Emoji)
+pohon (2D): fluent-emoji-flat:deciduous-tree — MIT (Microsoft Fluent Emoji)
+pohon-kelapa: "Palm Tree" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/A6cKJYFsIb
+pohon-kelapa (2D): fluent-emoji-flat:palm-tree — MIT (Microsoft Fluent Emoji)
+cemara: "Pine" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/igSu0cPoBz
+cemara (2D): fluent-emoji-flat:evergreen-tree — MIT (Microsoft Fluent Emoji)
+bunga: "Flower Group" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/hfPzQAedOe
+bunga (2D): fluent-emoji-flat:hibiscus — MIT (Microsoft Fluent Emoji)
+batu: "Rock" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/RtLRqYjfMs
+batu (2D): fluent-emoji-flat:rock — MIT (Microsoft Fluent Emoji)
+gunung: "Mountain" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/7HYR2s9JVi
+gunung (2D): fluent-emoji-flat:snow-capped-mountain — MIT (Microsoft Fluent Emoji)
+gunung-berapi (2D): fluent-emoji-flat:volcano — MIT (Microsoft Fluent Emoji)
+awan: "Cloud" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/KdFNOVn1Gf
+awan (2D): fluent-emoji-flat:cloud — MIT (Microsoft Fluent Emoji)
+pulau: "Floating Island" oleh cg_world — CC0 1.0 — https://poly.pizza/m/GZKvAswLh6
+pulau (2D): fluent-emoji-flat:desert-island — MIT (Microsoft Fluent Emoji)
+kaktus: "Cactus Flowers" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/Da39rzd54k
+kaktus (2D): fluent-emoji-flat:cactus — MIT (Microsoft Fluent Emoji)
+jamur: "Mushroom" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/db1tjMhmiA
+jamur (2D): fluent-emoji-flat:mushroom — MIT (Microsoft Fluent Emoji)
+daun (2D): fluent-emoji-flat:maple-leaf — MIT (Microsoft Fluent Emoji)
+semak: "Bush" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/ooG6CkLyE8
+semak (2D): fluent-emoji-flat:herb — MIT (Microsoft Fluent Emoji)
+bambu: "Bamboo" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/xBPj13w3JQ
+bambu (2D): fluent-emoji-flat:pine-decoration — MIT (Microsoft Fluent Emoji)
+api-unggun: "Bonfire" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/k1e0cOzi8A
+api-unggun (2D): fluent-emoji-flat:fire — MIT (Microsoft Fluent Emoji)
+planet: "Planet" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/9g1aIbfR9Y
+planet (2D): fluent-emoji-flat:ringed-planet — MIT (Microsoft Fluent Emoji)
+bulan (2D): fluent-emoji-flat:full-moon — MIT (Microsoft Fluent Emoji)
+bintang-laut: "Sea Urchin Open" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/LdYoJyw4pQ
+karang (2D): fluent-emoji-flat:coral — MIT (Microsoft Fluent Emoji)
+kayu-gelondong: "Wood Log" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/L4E32Wee6C
+kayu-gelondong (2D): fluent-emoji-flat:wood — MIT (Microsoft Fluent Emoji)
+koin: "Coin" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/7IrL01B97W
+koin (2D): fluent-emoji-flat:coin — MIT (Microsoft Fluent Emoji)
+tumpukan-koin: "Coin Piles" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/9OWkKczINo
+tumpukan-koin (2D): fluent-emoji-flat:coin — MIT (Microsoft Fluent Emoji)
+uang (2D): fluent-emoji-flat:money-bag — MIT (Microsoft Fluent Emoji)
+dompet (2D): fluent-emoji-flat:purse — MIT (Microsoft Fluent Emoji)
+kartu-kredit (2D): fluent-emoji-flat:credit-card — MIT (Microsoft Fluent Emoji)
+troli (2D): fluent-emoji-flat:shopping-cart — MIT (Microsoft Fluent Emoji)
+keranjang (2D): fluent-emoji-flat:basket — MIT (Microsoft Fluent Emoji)
+kado (2D): fluent-emoji-flat:wrapped-gift — MIT (Microsoft Fluent Emoji)
+trofi: "Trophy" oleh CreativeTrio — CC0 1.0 — https://poly.pizza/m/fLy8KmmD1t
+trofi (2D): fluent-emoji-flat:trophy — MIT (Microsoft Fluent Emoji)
+medali (2D): fluent-emoji-flat:sports-medal — MIT (Microsoft Fluent Emoji)
+mahkota: "Crown" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/i0PZVuVlYv
+mahkota (2D): fluent-emoji-flat:crown — MIT (Microsoft Fluent Emoji)
+berlian: "Gem Green" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/kbgiCMzdxg
+berlian (2D): fluent-emoji-flat:gem-stone — MIT (Microsoft Fluent Emoji)
+emas: "Gold Bars" oleh hat_my_guy — CC0 1.0 — https://poly.pizza/m/O8IbRMytLf
+timbangan (2D): fluent-emoji-flat:balance-scale — MIT (Microsoft Fluent Emoji)
+kalkulator (2D): fluent-emoji-flat:abacus — MIT (Microsoft Fluent Emoji)
+peti-harta: "Chest Gold" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/4jqKCGHpUO
+peti-harta (2D): noto:treasure-chest — Apache-2.0 (Google Noto Emoji)
+tas-belanja (2D): fluent-emoji-flat:shopping-bags — MIT (Microsoft Fluent Emoji)
+papan-tanda: "Arrow Sign" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/dwmvPHHCdq
+otak (2D): fluent-emoji-flat:brain — MIT (Microsoft Fluent Emoji)
+jantung (2D): fluent-emoji-flat:anatomical-heart — MIT (Microsoft Fluent Emoji)
+gigi (2D): fluent-emoji-flat:tooth — MIT (Microsoft Fluent Emoji)
+tengkorak: "Skull" oleh Kay Lousberg — CC0 1.0 — https://poly.pizza/m/7clFQGz5jH
+tengkorak (2D): fluent-emoji-flat:skull — MIT (Microsoft Fluent Emoji)
+tulang: "Bone" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/uMs0lDp1u3
+tulang (2D): fluent-emoji-flat:bone — MIT (Microsoft Fluent Emoji)
+dna (2D): fluent-emoji-flat:dna — MIT (Microsoft Fluent Emoji)
+atom (2D): fluent-emoji-flat:atom-symbol — MIT (Microsoft Fluent Emoji)
+mikroskop (2D): fluent-emoji-flat:microscope — MIT (Microsoft Fluent Emoji)
+tabung-reaksi: "Potion Bottle" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/7qbuf1TS8C
+tabung-reaksi (2D): fluent-emoji-flat:test-tube — MIT (Microsoft Fluent Emoji)
+pil (2D): fluent-emoji-flat:pill — MIT (Microsoft Fluent Emoji)
+suntik (2D): fluent-emoji-flat:syringe — MIT (Microsoft Fluent Emoji)
+bola-dunia: "Planet" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/B7xd3SZq0z
+bola-dunia (2D): fluent-emoji-flat:globe-showing-americas — MIT (Microsoft Fluent Emoji)
+teleskop: "Telescope" oleh CreativeTrio — CC0 1.0 — https://poly.pizza/m/RjyTCQvA8b
+teleskop (2D): fluent-emoji-flat:telescope — MIT (Microsoft Fluent Emoji)
+magnet (2D): fluent-emoji-flat:magnet — MIT (Microsoft Fluent Emoji)
+virus (2D): fluent-emoji-flat:microbe — MIT (Microsoft Fluent Emoji)
+sel (2D): fluent-emoji-flat:microbe — MIT (Microsoft Fluent Emoji)
+paru-paru (2D): fluent-emoji-flat:lungs — MIT (Microsoft Fluent Emoji)
+mata (2D): fluent-emoji-flat:eye — MIT (Microsoft Fluent Emoji)
+stetoskop (2D): fluent-emoji-flat:stethoscope — MIT (Microsoft Fluent Emoji)
+bola (2D): fluent-emoji-flat:soccer-ball — MIT (Microsoft Fluent Emoji)
+bola-basket (2D): fluent-emoji-flat:basketball — MIT (Microsoft Fluent Emoji)
+raket (2D): fluent-emoji-flat:tennis — MIT (Microsoft Fluent Emoji)
+dumbel: "Dumbbell" oleh CreativeTrio — CC0 1.0 — https://poly.pizza/m/PW9q10xh5g
+catur (2D): fluent-emoji-flat:chess-pawn — MIT (Microsoft Fluent Emoji)
+dadu (2D): fluent-emoji-flat:game-die — MIT (Microsoft Fluent Emoji)
+gitar (2D): fluent-emoji-flat:guitar — MIT (Microsoft Fluent Emoji)
+piano (2D): fluent-emoji-flat:musical-keyboard — MIT (Microsoft Fluent Emoji)
+drum (2D): fluent-emoji-flat:drum — MIT (Microsoft Fluent Emoji)
+papan-skate (2D): fluent-emoji-flat:skateboard — MIT (Microsoft Fluent Emoji)
+sepatu-roda (2D): fluent-emoji-flat:kite — MIT (Microsoft Fluent Emoji)
+teddy (2D): fluent-emoji-flat:teddy-bear — MIT (Microsoft Fluent Emoji)
+balon (2D): fluent-emoji-flat:balloon — MIT (Microsoft Fluent Emoji)
+jam-pasir (2D): fluent-emoji-flat:hourglass-done — MIT (Microsoft Fluent Emoji)
+pedang: "Sword" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/9lLmH8Et4K
+pedang (2D): fluent-emoji-flat:crossed-swords — MIT (Microsoft Fluent Emoji)
+perisai: "Shield" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/srN1KGAO7f
+perisai (2D): fluent-emoji-flat:shield — MIT (Microsoft Fluent Emoji)
+palu (2D): fluent-emoji-flat:hammer — MIT (Microsoft Fluent Emoji)
+obeng: "Wrench" oleh Pichuliru — CC0 1.0 — https://poly.pizza/m/yB1WmvFQNr
+obeng (2D): fluent-emoji-flat:screwdriver — MIT (Microsoft Fluent Emoji)
+kunci-inggris: "Wrench" oleh Armory_3D — CC0 1.0 — https://poly.pizza/m/TvT0yqLRln
+kunci-inggris (2D): fluent-emoji-flat:wrench — MIT (Microsoft Fluent Emoji)
+sekop: "Shovel" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/NrMejTU6kz
+sekop (2D): noto:shovel — Apache-2.0 (Google Noto Emoji)
+kapak: "Axe" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/W0UYZPYSXf
+kapak (2D): fluent-emoji-flat:axe — MIT (Microsoft Fluent Emoji)
+tangga: "Ladder" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/h2xOIRr1OP
+tangga (2D): fluent-emoji-flat:ladder — MIT (Microsoft Fluent Emoji)
+senter: "Torch" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/WGsvr4KOZd
+senter (2D): fluent-emoji-flat:flashlight — MIT (Microsoft Fluent Emoji)
+tali (2D): fluent-emoji-flat:knot — MIT (Microsoft Fluent Emoji)
+peta-kertas: "Scroll" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/MWGB9nxMIc
+peta-kertas (2D): fluent-emoji-flat:world-map — MIT (Microsoft Fluent Emoji)
+kompas: "Compass" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/LlnxQPETHh
+kompas (2D): fluent-emoji-flat:compass — MIT (Microsoft Fluent Emoji)
+lentera: "Lantern" oleh Kay Lousberg — CC0 1.0 — https://poly.pizza/m/CtHBJ1ufeW
+lentera (2D): fluent-emoji-flat:red-paper-lantern — MIT (Microsoft Fluent Emoji)
+jangkar (2D): fluent-emoji-flat:anchor — MIT (Microsoft Fluent Emoji)
+bendera-tiang: "Flag" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/FuOkF3WBrx
+tong: "Barrel" oleh Quaternius — CC0 1.0 — https://poly.pizza/m/ONdghDBByN
+balon-udara: buatan KlikStudio
+bendera-merah-putih: buatan KlikStudio
+celengan: buatan KlikStudio
+drone: buatan KlikStudio
+gawang: buatan KlikStudio
+kapal-selam: buatan KlikStudio
+kartu-sim: buatan KlikStudio
+kasir: buatan KlikStudio
+mesin-ketik: buatan KlikStudio
+monas: buatan KlikStudio
+papan-tulis: buatan KlikStudio
+piramida: buatan KlikStudio
+server: buatan KlikStudio
+tablet: buatan KlikStudio
