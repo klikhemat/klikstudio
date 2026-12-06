@@ -1,9 +1,9 @@
-# Penginstal KlikStudio 3.0.6 — Windows 10/11 (PowerShell). Tidak butuh hak administrator.
+# Penginstal KlikStudio 3.0.7 — Windows 10/11 (PowerShell). Tidak butuh hak administrator.
 # Pakai:   irm https://klikhemat.github.io/klikstudio/pasang.ps1 | iex
 # Hapus:   $env:KLIK_HAPUS=1; irm https://klikhemat.github.io/klikstudio/pasang.ps1 | iex
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
-$VERSI = '3.0.6'; $URL = 'https://klikhemat.github.io/klikstudio/'; $PAKET = 'klikstudio-3.0.6.tar.gz'; $NODE_VER = '22.12.0'
+$VERSI = '3.0.7'; $URL = 'https://klikhemat.github.io/klikstudio/'; $PAKET = 'klikstudio-3.0.7.tar.gz'; $NODE_VER = '22.12.0'
 $APP = if ($env:KLIK_APP) { $env:KLIK_APP } else { Join-Path $env:LOCALAPPDATA 'KlikStudio' }
 $DATA = if ($env:KLIK_HOME) { $env:KLIK_HOME } else { Join-Path $env:USERPROFILE '.klikstudio' }
 $TASK = 'KlikStudio'
@@ -89,5 +89,11 @@ if (-not $ready) { Fail 'KlikStudio belum menjawab.' "Lihat log: $DATA\log\kliks
 @{ versi = $VERSI; port = $PORT; lokasi = $APP; mode = 'task'; dipasang = (Get-Date).ToUniversalTime().ToString('o') } | ConvertTo-Json | Set-Content $inst
 Ok "KlikStudio menjawab di port $PORT"
 $LINK = "http://127.0.0.1:$PORT/"
+# Pintasan di Desktop dengan ikon KlikStudio
+try {
+  $desk = [Environment]::GetFolderPath('Desktop')
+  Set-Content -Path (Join-Path $desk 'KlikStudio.url') -Value "[InternetShortcut]`r`nURL=$LINK`r`nIconFile=$(Join-Path $DEST 'klik\ikon.ico')`r`nIconIndex=0"
+  Ok 'Pintasan KlikStudio dibuat di Desktop'
+} catch { Info 'Pintasan Desktop tidak bisa dibuat — buka alamat di atas secara manual.' }
 Write-Host ""; Write-Host "  KlikStudio siap!  Buka:  $LINK" -ForegroundColor Green; Write-Host ""
 Start-Process $LINK
