@@ -1,9 +1,9 @@
-# Penginstal KlikStudio 3.16.1 — Windows 10/11 (PowerShell). Tidak butuh hak administrator.
+# Penginstal KlikStudio 3.16.2 — Windows 10/11 (PowerShell). Tidak butuh hak administrator.
 # Pakai:   irm https://klikhemat.github.io/klikstudio/pasang.ps1 | iex
 # Hapus:   $env:KLIK_HAPUS=1; irm https://klikhemat.github.io/klikstudio/pasang.ps1 | iex
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
-$VERSI = '3.16.1'; $URL = 'https://klikhemat.github.io/klikstudio/'; $PAKET = 'klikstudio-3.16.1.tar.gz'; $NODE_VER = '22.12.0'
+$VERSI = '3.16.2'; $URL = 'https://klikhemat.github.io/klikstudio/'; $PAKET = 'klikstudio-3.16.2.tar.gz'; $NODE_VER = '22.12.0'
 $APP = if ($env:KLIK_APP) { $env:KLIK_APP } else { Join-Path $env:LOCALAPPDATA 'KlikStudio' }
 $DATA = if ($env:KLIK_HOME) { $env:KLIK_HOME } else { Join-Path $env:USERPROFILE '.klikstudio' }
 $TASK = 'KlikStudio'
