@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
-# Penginstal KlikStudio 3.16.1 — Linux, macOS, dan server (VPS).
+# Penginstal KlikStudio 3.16.2 — Linux, macOS, dan server (VPS).
 # Pakai:   curl -fsSL https://klikhemat.github.io/klikstudio/pasang.sh | bash
 # Hapus:   curl -fsSL https://klikhemat.github.io/klikstudio/pasang.sh | bash -s -- --hapus
 # Aman dijalankan ulang (untuk memperbarui). Tidak butuh sudo/administrator.
 set -euo pipefail
 
-VERSI="3.16.1"
+VERSI="3.16.2"
 URL="https://klikhemat.github.io/klikstudio/"
-PAKET="klikstudio-3.16.1.tar.gz"
+PAKET="klikstudio-3.16.2.tar.gz"
 NODE_VER="22.12.0"
 APP="${KLIK_APP:-$HOME/.klikstudio-app}"
 DATA="${KLIK_HOME:-$HOME/.klikstudio}"
